@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+data/*.db
+data/*.db-journal
+logs/*.log
+*.log
+
+# Configuration (keep template, ignore local)
+config.yaml
+!config.yaml.template
+
+# Apple specific
+.AppleDouble
+.LSOverride
+
+# LaunchAgents
+*.plist
+!*.plist.template
+
+# Claude Code
+.claude/

@@ -1,0 +1,54 @@
+# Morning Brief Configuration
+
+# Email Settings
+email:
+  account_name: "Exchange"
+  lookback_hours: 48
+  max_emails: 50
+  fetch_timeout: 180  # seconds (3 minutes) - timeout for AppleScript email fetching
+  excluded_folders:
+    - "Sent Messages"
+    - "Deleted Items"
+    - "Junk"
+    - "Spam"
+    - "Trash"
+    - "Drafts"
+
+# Ollama Settings
+ollama:
+  model: "llama3.1:8b"
+  host: "http://localhost:11434"
+  temperature: 0.3
+  timeout: 60  # seconds
+
+# Reminder Settings
+reminders:
+  list_name: "Work Action Items"
+  priority_labels:
+    URGENT: "🔴 URGENT"
+    HIGH: "🟠 HIGH"
+    MEDIUM: "🟡 MEDIUM"
+    LOW: "🟢 LOW"
+  day_counter_enabled: true  # Add "Day 2", "Day 3" etc. to pending reminders
+
+# Schedule Settings
+schedule:
+  time: "10:00"  # 24-hour format
+  timezone: "Asia/Kolkata"  # IST
+
+# Database Settings
+database:
+  path: "data/morning_brief.db"
+
+# Logging Settings
+logging:
+  log_dir: "logs"
+  log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  max_log_files: 10  # Keep last 10 days of logs
+  log_file_pattern: "morning_brief_%Y%m%d.log"
+
+# AppleScript Settings
+applescript:
+  scripts_dir: "applescripts"
+  mail_launch_wait: 5  # seconds to wait for Mail.app to launch
+  reminders_launch_wait: 3  # seconds to wait for Reminders.app to launch
